@@ -1,0 +1,17 @@
+{
+ "report": {
+  "company": "Sony Music Entertainment UK Ltd",
+  "document": "Annual accounts made up to 2026-03-31 (Companies House 01471066, filed 2026-11-12)",
+  "period_end": "2026-03-31",
+  "period_type": "FY",
+  "url": "https://find-and-update.company-information.service.gov.uk/company/01471066/filing-history/MzU1NTU2NTk5NGFkaXF6a2N4/document?format=pdf&download=1",
+  "statements_included": "IS,BS,CF",
+  "pages_hint": "",
+  "note": "Full accounts made up to 31 March 2026",
+  "basis": "company"
+ },
+ "status": "excluded",
+ "fails": [
+  "not read: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdEc3TmfN56u6F4qH2DY'}"
+ ]
+}
